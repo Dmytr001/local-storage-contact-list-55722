@@ -1,0 +1,42 @@
+form {
+  max-width: 720px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  font-size: 1rem;
+}
+
+.form-row input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #767676;
+  border-radius: 2px;
+  font-size: 0.95rem;
+}
+
+.address {
+  background-color: #efefef;
+  padding: 12px 12px 4px 8px;
+  margin: 16px 0;
+}
+
+button {
+  width: 220px;
+  padding: 6px 12px;
+  border: 1px solid #767676;
+  border-radius: 2px;
+  background-color: #efefef;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button:hover {
+  background-color: #e2e2e2;
+}

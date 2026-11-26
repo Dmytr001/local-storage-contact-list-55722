@@ -1,0 +1,19 @@
+li {
+  margin-bottom: 6px;
+}
+
+button.delete {
+  margin-left: 6px;
+  padding: 2px 6px;
+  color: #e53935;
+  background-color: #ffffff;
+  border: 1px solid #e53935;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+button.delete:hover {
+  background-color: #e53935;
+  color: #ffffff;
+}
